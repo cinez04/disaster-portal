@@ -1,38 +1,61 @@
 .App {
   text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 20px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+  color: #c0392b;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h2 {
+  margin-top: 30px;
+  color: #e74c3c;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+ul {
+  list-style: none;
+  padding: 0;
+  max-width: 800px;
+  margin: 10px auto;
+}
+
+li {
+  background: #f2f2f2;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+/* Cards */
+.card-container {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #e74c3c;
   color: white;
+  padding: 20px;
+  border-radius: 8px;
+  flex: 1;
+  margin: 5px;
+  min-width: 200px;
+}
+.dashboard {
+  border: 2px solid red;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
+@media(max-width: 768px) {
+  .card-container {
+    flex-direction: column;
+    align-items: center;
   }
 }
